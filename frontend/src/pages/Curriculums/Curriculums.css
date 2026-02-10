@@ -1,0 +1,65 @@
+/* Стили для учебных планов */
+.curriculums-page h1 {
+  color: #003366;
+  margin-bottom: 20px;
+}
+
+.curriculums-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.curriculum-card {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.curriculum-card h2 {
+  color: #003366;
+  margin: 0 0 10px 0;
+  font-size: 22px;
+}
+
+.curriculum-meta {
+  color: #0066cc;
+  font-size: 14px;
+  margin: 0 0 15px 0;
+  font-weight: 500;
+}
+
+.curriculum-desc {
+  color: #666;
+  margin: 0 0 20px 0;
+}
+
+.subjects-list h3 {
+  color: #333;
+  font-size: 18px;
+  margin: 0 0 10px 0;
+}
+
+.subjects-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.subjects-list li {
+  padding: 10px;
+  border-left: 3px solid #0066cc;
+  background: #f8f9fa;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.subjects-list li strong {
+  color: #003366;
+}
+
+.subjects-list li span {
+  color: #666;
+  font-size: 14px;
+}

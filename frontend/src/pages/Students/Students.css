@@ -1,0 +1,74 @@
+/* Стили для студентов */
+.students-page h1 {
+  color: #003366;
+  margin-bottom: 20px;
+}
+
+.filters {
+  margin-bottom: 30px;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.filters label {
+  font-weight: 500;
+  color: #333;
+}
+
+.filters select {
+  padding: 8px 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.student-group {
+  margin-bottom: 40px;
+}
+
+.student-group h2 {
+  color: #0066cc;
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+.students-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.student-card {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  text-decoration: none;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.student-card:hover {
+  transform: translateY(-3px);
+}
+
+.student-photo {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.student-card h3 {
+  color: #003366;
+  font-size: 16px;
+  margin: 0 0 5px 0;
+}
+
+.student-card p {
+  color: #666;
+  font-size: 13px;
+  margin: 0;
+}

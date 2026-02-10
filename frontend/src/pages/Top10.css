@@ -1,0 +1,80 @@
+/* Стили для Top10 */
+.top10-page h1 {
+  color: #003366;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.top10-table {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background: #003366;
+  color: white;
+}
+
+th {
+  padding: 15px;
+  text-align: left;
+  font-weight: 600;
+}
+
+td {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+tbody tr:hover {
+  background: #f8f9fa;
+}
+
+.top-3 {
+  background: #fff9e6;
+}
+
+.rank {
+  font-weight: bold;
+  font-size: 20px;
+  color: #0066cc;
+  text-align: center;
+}
+
+.table-photo {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.name {
+  font-weight: 500;
+  color: #003366;
+}
+
+.gpa, .total {
+  font-weight: 600;
+  color: #0066cc;
+}
+
+@media (max-width: 768px) {
+  th, td {
+    padding: 10px 5px;
+    font-size: 12px;
+  }
+}
